@@ -30,15 +30,6 @@ The design is based on the original FEDEVEL ESP32 with USB-C reference project a
 ![Schematic](Images/Schematic.png)
 
 
-## Manufacturing Outputs
-
-Manufacturing-related files are provided, including:
-
-- Gerber files
-- NC Drill files
-- Bill of Materials (BOM)
-- Pick and Place data 
-
 **Project Status:** PCB design completed. Physical fabrication and hardware testing have not yet been performed.
 
 ## Reference Design & Credits
