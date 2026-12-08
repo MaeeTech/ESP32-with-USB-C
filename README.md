@@ -62,8 +62,3 @@ Original reference project:
 [FEDEVEL – ESP32 with USB-C](https://github.com/FEDEVEL/esp32-with-usbc)
 
 This repository is intended to document my implementation and study of the reference hardware design.
-
-## Tools Used
-
-- Altium Designer
-- Git / GitHub
