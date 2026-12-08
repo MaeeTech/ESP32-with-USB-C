@@ -21,7 +21,8 @@ The design is based on the original FEDEVEL ESP32 with USB-C reference project a
 ![PCB Top View](Images/PCB_Top_3D.png)
 
 ### 3D PCB View – Bottom
-![PCB Bottom View](Images/PCB_Bottom_3D.png)
+![<img width="508" height="336" alt="Maeetech Development Board Rotation Grid" src="https://github.com/user-attachments/assets/542bc590-33a8-4f17-8305-dbc41fd4f8e3" />
+)
 
 ### PCB Layout
 ![PCB Layout](Images/PCB_Layout.png)
