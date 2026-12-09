@@ -1,13 +1,6 @@
 # ESP32-S3-MINI USB-C Development Board
 
-A hardware design implementation of an ESP32-S3-MINI development board featuring a USB Type-C interface, designed using Altium Designer.
-
-## Hardware Design
-
-- **Microcontroller:** ESP32-S3-MINI
-- **USB Interface:** USB Type-C
-- **PCB Design Software:** Altium Designer
-- **Design Type:** 4-Layer PCB
+A 4-layer ESP32-S3-MINI development board featuring a USB Type-C interface, designed using Altium Designer.
 
 ### 3D PCB View
 <img width="1984" height="793" alt="1796766020196" src="https://github.com/user-attachments/assets/a0eabacc-6dc2-48e5-8145-8036944fa124" />
