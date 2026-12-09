@@ -1,39 +1,38 @@
-Date:		12/8/2026
-Time:		6:37:17 AM
-Elapsed Time:		00:00:00
-Filename:		D:\Altium Projects\ESP32 USB-C\ESP32 With USBC PCB V1I1.PcbDoc
-Warnings:		0
-Rule Violations:		0
-Summary
-Warnings	Count
-Total	0
+Date: 12/8/2026
+Time: 6:37:17 AM
+Elapsed Time:	00:00:00
+Filename:	D:\Altium Projects\ESP32 USB-C\ESP32 With USBC PCB V1I1.PcbDoc
+Warnings:	0
+Rule Violations: 0
+Warnings               Total	0
 
 Rule Violations	Count
-Clearance Constraint (Gap=8mil) (InDifferentialPairClass('DIFF90')),(All)	0
-Clearance Constraint (Gap=6mil) ((WithinRoom('FTDI') or WithinRoom('USBC2') or WithinRoom('USBC1')) And (Layer = 'L1')),(All)	0
-Clearance Constraint (Gap=10mil) (All),(All)	0
-Short-Circuit Constraint (Allowed=No) (All),(All)	0
-Un-Routed Net Constraint ( (All) )	0
-Modified Polygon (Allow modified: No), (Allow shelved: No)	0
-Width Constraint (Min=6mil) (Max=100mil) (Preferred=10mil) (All)	0
-Routing Topology Rule(Topology=Shortest) (All)	0
-Routing Layers(All)	0
-Routing Via (MinHoleWidth=12mil) (MaxHoleWidth=12mil) (PreferredHoleWidth=12mil) (MinWidth=24mil) (MaxWidth=24mil) (PreferedWidth=24mil) (All)	0
+Clearance Constraint (Gap=8mil) (InDifferentialPairClass('DIFF90')),(All): 0
+Clearance Constraint (Gap=6mil) ((WithinRoom('FTDI') or WithinRoom('USBC2') or WithinRoom('USBC1')) And (Layer = 'L1')),(All): 0
+Clearance Constraint (Gap=10mil) (All),(All): 0
+Short-Circuit Constraint (Allowed=No) (All),(All): 0
+Un-Routed Net Constraint ( (All) ): 0
+Modified Polygon (Allow modified: No), (Allow shelved: No): 0
+Width Constraint (Min=6mil) (Max=100mil) (Preferred=10mil) (All): 0
+Routing Topology Rule(Topology=Shortest) (All):	0
+Routing Layers(All):	0
+Routing Via (MinHoleWidth=12mil) (MaxHoleWidth=12mil) (PreferredHoleWidth=12mil) (MinWidth=24mil) (MaxWidth=24mil) (PreferedWidth=24mil) (All):	0
 Differential Pairs Uncoupled Length using the Gap Constraints (Min=8mil) (Max=8.1mil) (Prefered=8mil) and Width Constraints (Min=5.1mil) (Max=6.23mil) (Prefered=6.03mil) (InDifferentialPairClass('DIFF90'))	0
-Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)	0
-Hole Size Constraint (Min=1mil) (Max=100mil) (All)	0
-Pads and Vias to follow the Drill pairs settings	0
-Hole To Hole Clearance (Gap=10mil) (All),(All)	0
-Minimum Solder Mask Sliver (Gap=3.15mil) (All),(All)	0
-Silk To Solder Mask (Clearance=6mil) (IsPad),(All)	0
-Silk to Silk (Clearance=3.15mil) (All),(All)	0
-Net Antennae (Tolerance=0mil) (All)	0
-Room USBC2 (Bounding Region = (10164mil, 10077mil, 10316mil, 10367mil) (False)	0
-Room USBC1 (Bounding Region = (10164mil, 10632mil, 10313mil, 10926mil) (False)	0
-Room FTDI (Bounding Region = (10600mil, 10637mil, 10840mil, 10873mil) (False)	0
-Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R1')),(InComponent('R2'))	0
-Component Clearance Constraint ( Horizontal Gap = 10mil, Vertical Gap = 10mil ) (All),(All)	0
-Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R23')),(InComponent('R25'))	0
-Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R24')),(InComponent('R26'))	0
-Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)	0
-Total	0
+Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All):	0
+Hole Size Constraint (Min=1mil) (Max=100mil) (All):	0
+Pads and Vias to follow the Drill pairs settings:	0
+Hole To Hole Clearance (Gap=10mil) (All),(All):	0
+Minimum Solder Mask Sliver (Gap=3.15mil) (All),(All):	0
+Silk To Solder Mask (Clearance=6mil) (IsPad),(All):	0
+Silk to Silk (Clearance=3.15mil) (All),(All):	0
+Net Antennae (Tolerance=0mil) (All):	0
+Room USBC2 (Bounding Region = (10164mil, 10077mil, 10316mil, 10367mil) (False):	0
+Room USBC1 (Bounding Region = (10164mil, 10632mil, 10313mil, 10926mil) (False):	0
+Room FTDI (Bounding Region = (10600mil, 10637mil, 10840mil, 10873mil) (False): 0
+Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R1')),(InComponent('R2')):	0
+Component Clearance Constraint ( Horizontal Gap = 10mil, Vertical Gap = 10mil ) (All),(All):	0
+Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R23')),(InComponent('R25')):	0
+Component Clearance Constraint ( Horizontal Gap = -1mil, Vertical Gap = -1mil ) (InComponent('R24')),(InComponent('R26')):	0
+Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All):	0
+
+Total:	0
