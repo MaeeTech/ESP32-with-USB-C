@@ -2,12 +2,6 @@
 
 A hardware design implementation of an ESP32-S3-MINI development board featuring a USB Type-C interface, designed using Altium Designer.
 
-## Project Overview
-
-This repository contains the schematic, PCB layout, Altium Designer project files, and manufacturing outputs of an ESP32-S3-MINI development board.
-
-The design is based on the original FEDEVEL ESP32 with USB-C reference project and has been recreated as a personal hardware design project.
-
 ## Hardware Design
 
 - **Microcontroller:** ESP32-S3-MINI
