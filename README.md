@@ -2,7 +2,7 @@
 
 A 4-layer ESP32-S3-MINI development board featuring a USB Type-C interface, designed using Altium Designer.
 
-<img width="943" height="407" alt="2026-12-08 (18) png" src="https://github.com/user-attachments/assets/9be23eff-ef8f-4e00-b4e8-70b7152b0fbb" />
+<img width="423" height="150" alt="ESP32  With USBC PCB V1I1" src="https://github.com/user-attachments/assets/3fe2dd37-c5e2-4e63-ab9b-5bd0b7b74658" />
 
 
 **Project Status:** PCB design completed. Physical fabrication and hardware testing have not yet been performed.
